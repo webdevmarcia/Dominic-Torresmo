@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dominic Torresmo | Motorista Particular </title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#b8c9d3",
+                        "secondary": "#b8c9d3",
+                        "primary-container": "#1a237e",
+                        "on-tertiary-fixed-variant": "#5b4300",
+                        "surface-container": "#201f1f",
+                        "on-error-container": "#ffdad6",
+                        "on-error": "#690005",
+                        "on-secondary": "#23333a",
+                        "surface-container-highest": "#353534",
+                        "tertiary": "#fabd00",
+                        "tertiary-fixed": "#ffdf9e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-tertiary-container": "#c09000",
+                        "on-surface": "#e5e2e1",
+                        "surface-dim": "#131313",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-surface": "#e5e2e1",
+                        "inverse-on-surface": "#313030",
+                        "on-primary-container": "#8690ee",
+                        "outline-variant": "#454652",
+                        "secondary-container": "#3b4b53",
+                        "secondary-fixed": "#d4e5ef",
+                        "surface-tint": "#bdc2ff",
+                        "on-primary": "#1b247f",
+                        "on-surface-variant": "#c6c5d4",
+                        "on-secondary-container": "#aabbc5",
+                        "inverse-primary": "#4c56af",
+                        "primary": "#bdc2ff",
+                        "tertiary-container": "#3f2d00",
+                        "outline": "#908f9d",
+                        "on-secondary-fixed": "#0d1e25",
+                        "on-primary-fixed": "#000767",
+                        "surface-bright": "#393939",
+                        "on-secondary-fixed-variant": "#394951",
+                        "surface-container-high": "#2a2a2a",
+                        "on-tertiary-fixed": "#261a00",
+                        "background": "#131313",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary": "#3f2e00",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary-fixed-variant": "#343d96",
+                        "primary-fixed": "#e0e0ff",
+                        "tertiary-fixed-dim": "#fabd00",
+                        "surface-variant": "#353534",
+                        "surface": "#131313",
+                        "error": "#ffb4ab"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .tonal-transition {
+            background: linear-gradient(to bottom, var(--tw-gradient-from), transparent);
+        }
+        .glass-card {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+
+  <style>
+    p {
+        text-align: justify;
+    }
+  </style>
+
+
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-[#131313]/80">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold tracking-[-0.02em] text-[#fabd00] dark:text-[#fabd00] font-manrope">Dominic Torresmo</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#b8c9d3] hover:text-[#bdc2ff] transition-colors font-manrope tracking-tighter font-bold" href="index.html"> Início</a>
+<a class="text-[#b8c9d3] hover:text-[#bdc2ff] transition-colors font-manrope tracking-tighter font-bold" href="#services">Serviços</a>
+<a class="text-[#b8c9d3] hover:text-[#bdc2ff] transition-colors font-manrope tracking-tighter font-bold" href="#contact">Contatos</a>
+</div>
+
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: Intentional Asymmetry -->
+<section class="relative min-h-[795px] flex items-center overflow-hidden px-6 lg:px-12">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover grayscale-[20%]" data-alt="Side profile of a sleek black luxury sedan parked on a scenic cliff overlooking the blue ocean of Setúbal at dusk with soft cool lighting" src="imagens/car.png"/>
+</div>
+<div class="relative z-20 max-w-4xl pt-12">
+<div class="inline-block px-4 py-1 mb-6 rounded-full border border-primary/20 bg-primary/10 backdrop-blur-sm">
+<span class="font-label text-xs uppercase tracking-widest text-primary"> Motorista particular</span>
+</div>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter text-on-surface mb-6 leading-[0.9]">
+                   Viagens com segurança e confiança em Setúbal
+</h1>
+<p class="font-body text-lg md:text-xl text-secondary max-w-xl mb-10 leading-relaxed">
+                    Experimente o conforto de um serviço de transporte personalizado. Pontualidade, discrição e o melhor trajeto para o seu destino na Margem Sul.
+                </p>
+<div class="flex flex-wrap gap-4">
+
+                        
+
+</div>
+</div>
+
+
+</section>
+<!-- Services Section: Bento Grid -->
+<section id ="services" class="py-24 px-6 lg:px-12 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div   class="max-w-2xl">
+<h2 class="font-headline text-4xl font-bold tracking-tighter text-on-surface mb-4"> Serviços </h2>
+<p class="text-secondary font-body"> Soluções de transporte desenhadas para as suas necessidades específicas.</p>
+</div>
+<div class="hidden md:block h-[1px] flex-1 bg-outline-variant/15 mx-12"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]">
+<!-- Executive Travel -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Interior of a luxury car with premium leather seating and ambient lighting, a tablet and newspaper on the back seat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGwaZG6D5ShuHLKkPkxhW3ihOmNW4_c9JlFlB2IaqdOcEh2u31sEFQpH4FAwwDOmydZ3yjvCr-pJYwAXjNND-MLiPE9mNzvT6wuwKCDfYflRQ3nw7kO11XO65sYiJB1F2_maJ91RlypdMEXM95V5ApJBwyqYf4RLXxKGq342gmVebMdn0BYqDLfvMRaxJqte2VUuwzMn--3br_DQ2h_P2TLQ1IcUde2tmXYut7bCiXP2lWerBYldq4hbQLVF0n37D7Df-s2gx9JQI"/>
+</div>
+<div class="relative z-10 p-8 h-full flex flex-col justify-end bg-gradient-to-t from-background via-background/40 to-transparent">
+<div class="flex items-center gap-2 mb-2 text-tertiary">
+<span class="material-symbols-outlined" data-weight="fill">directions_car</span>
+
+</div>
+<h3 class="font-headline text-3xl font-bold tracking-tighter mb-2"> Viagens Locais </h3>
+<p class="text-secondary max-w-md font-body text-sm leading-relaxed"> Desloque-se por Setúbal e arredores com total conforto para compromissos profissionais ou lazer.</p>
+</div>
+</div>
+<!-- Airport Transfer -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container-low">
+<div class="absolute inset-0 opacity-30 group-hover:opacity-50 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Soft focus of an airplane tail at sunset at a modern airport terminal, dramatic golden hour lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcp8aOicE7lmEi-mp8W0w1CvFcGf4Cug_AA8C-SuoRSHKgjrMIQNUS_WiA1nKvM6USQTvMkq3bREe2EmoZLVdlYAOeQREOaN6vOIzWCFxVpfXTk_o63PWEVWcwzDxRIpZAF-xOZtCi5U0hzPh2ln9brnJOBNl_ld_qhy-ugpSv9hh_urfajl84sThjeuGMUGy7ck6gE0Ni0CyaYKo9x3ZGFX-goNpGHKJpnhrvtg2rPw_bkhO614X7uKx2BU5_6FT1RgmexFwUYAo"/>
+</div>
+<div class="relative z-10 p-8 h-full flex flex-col justify-end bg-gradient-to-t from-background via-background/40 to-transparent">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined">flight_takeoff</span>
+</div>
+<h3 class="font-headline text-2xl font-bold tracking-tighter mb-2">Aeroporto</h3>
+<p class="text-secondary font-body text-sm"> Transferências diretas e pontuais para Lisboa e Porto. Aguardo por si na porta de desembarque. </p>
+</div>
+</div>
+<!-- Setúbal Tours -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container-low">
+<div class="absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="The scenic coast of Arrábida in Setúbal with turquoise water and limestone cliffs under a bright sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxwm-o4v_VoH8fkmendaVPXqpWJMVYpbXe1q_zFheluFU-Z5yvZDUSXr-E-cFvtbo1fWlb0pI898yESmNW72OnttYllNVV2vet7jaTFdL4eSjXy4wA1AkSWBaOtWM_d6IoRAWg_0Q4QpaKiABbVIZ1bFXEYBSAbbJtInKMd_yKSn015rS2fvf9v9l9Hq02UdiazvD1HQUVcYNZiU68c2sSC0rxKRUcNJt6uAl_LXLTD6UU8bOnLjxoXGHzAXjkhcr5TwijQE5u2Dw"/>
+</div>
+<div class="relative z-10 p-8 h-full flex flex-col justify-end bg-gradient-to-t from-background via-background/40 to-transparent">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined">explore</span>
+</div>
+<h3 class="font-headline text-2xl font-bold tracking-tighter mb-2"> Tours Privados </h3>
+<p class="text-secondary font-body text-sm"> Descubra a Serra da Arrábida e as caves de vinho de Azeitão com um guia local experiente.</p>
+</div>
+</div>
+<!-- Concierge / Contact -->
+<div class="md:col-span-8 flex items-center justify-between p-12 bg-surface-container-high rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -mr-20 -mt-20"></div>
+<div class="relative z-10 max-w-lg">
+<span class="font-label text-xs font-bold text-tertiary mb-2 block uppercase tracking-widest"> Disponível 24/7</span>
+<h3 class="font-headline text-3xl font-bold tracking-tighter mb-4"> Viagens noturnas</h3>
+<p class="text-secondary mb-6 font-body"> Os meus serviços 24h garantem a sua segurança e conforto. </p>
+
+</div>
+<div class="hidden lg:block">
+
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="mb-16 pt-24 pb-12 px-6 max-w-7xl mx-auto">
+<h2 class="text-5xl md:text-7xl font-bold tracking-tighter text-on-surface mb-4">Contatos</h2>
+<p class="text-secondary max-w-2xl text-lg"> Pronto para a sua viagem? <br> Entre em contacto para orçamentos ou reservas imediatas.</p>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-24 pb-12 px-6 max-w-7xl mx-auto">
+<!-- Left Column: Booking Form -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[40px_0_60px_-15px_rgba(255,255,255,0.02)]">
+<h3 class="text-2xl font-bold mb-8 text-primary"> Pedido de Reserva </h3>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="block font-label text-xs uppercase tracking-widest text-on-surface-variant">Data</label>
+<input class="w-full bg-surface-container-high border-none rounded-md focus:ring-1 focus:ring-primary/20 text-on-surface p-3 font-body" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label text-xs uppercase tracking-widest text-on-surface-variant">Hora</label>
+<input class="w-full bg-surface-container-high border-none rounded-md focus:ring-1 focus:ring-primary/20 text-on-surface p-3 font-body" type="time"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block font-label text-xs uppercase tracking-widest text-on-surface-variant"> Local de recolha</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary/60 text-sm" data-icon="location_on">location_on</span>
+<input class="w-full bg-surface-container-high border-none rounded-md focus:ring-1 focus:ring-primary/20 text-on-surface pl-10 p-3 font-body"  type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block font-label text-xs uppercase tracking-widest text-on-surface-variant">Destino</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-tertiary/60 text-sm" data-icon="flag">flag</span>
+<input class="w-full bg-surface-container-high border-none rounded-md focus:ring-1 focus:ring-primary/20 text-on-surface pl-10 p-3 font-body" type="text"/>
+</div>
+</div>
+<div class="space-y-2 pt-4">
+<button class="w-full bg-tertiary text-on-tertiary font-bold py-4 rounded-md hover:opacity-90 transition-opacity uppercase tracking-widest text-sm" type="submit"> Fazer pedido</button>
+</div>
+</form>
+</div>
+</div>
+<!-- Right Column: Contact & Map -->
+<div class="lg:col-span-5 space-y-8">
+<!-- Contact Details Card -->
+<div class="bg-surface-container p-8 rounded-xl space-y-8">
+<div class="flex items-start gap-4">
+<div class="bg-surface-container-highest p-3 rounded-md">
+<span class="material-symbols-outlined text-tertiary" data-icon="phone_iphone">phone_iphone</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-1">WhatsApp </p>
+<p class="text-l font-bold text-on-surface">+351 912 345 678</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-surface-container-highest p-3 rounded-md">
+<span class="material-symbols-outlined text-tertiary" data-icon="alternate_email">alternate_email</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-1">Email</p>
+<p class="text-l font-bold text-on-surface">dominic@torresmo</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-surface-container-highest p-3 rounded-md">
+<span class="material-symbols-outlined text-tertiary" data-icon="pin_drop">pin_drop</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-1"> Localização </p>
+<p class="text-l font-bold text-on-surface">Setúbal, Portugal</p>
+</div>
+</div>
+</div>
+<!-- Dominic -->
+<div class="relative rounded-xl  aspect-square  lg:aspect-auto h-80 group">
+<img class="w-full h-full object-cover filter grayscale contrast-125 opacity-40 group-hover:opacity-60 transition-opacity duration-700" data-alt="Minimalist dark themed map of Setubal coastline and Arrabida mountains with luxury automotive aesthetic markers" data-location="Setúbal" src="imagens/driver.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="bg-surface/80 backdrop-blur-md p-4 rounded-lg flex justify-between items-center">
+<div>
+
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-[#131313] dark:bg-[#131313] border-t border-[#bdc2ff]/15">
+<div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="text-[#fabd00] font-bold tracking-tighter text-xl font-manrope">Dominic Torresmo</span>
+<p class="font-manrope text-[0.75rem] text-[#b8c9d3]">© 2026 Dominic Torresmo. Todos os direitos reservados </p>
+</div>
+<div class="flex gap-8">
+<a class="font-manrope text-[0.75rem] text-[#b8c9d3] hover:text-white transition-opacity" href="#services">Serviços</a>
+<a class="font-manrope text-[0.75rem] text-[#b8c9d3] hover:text-white transition-opacity" href="#contact">Contatos</a>
+<a class="font-manrope text-[0.75rem] text-[#b8c9d3] hover:text-white transition-opacity" href="#">Termos de Serviço </a>
+<a class="font-manrope text-[0.75rem] text-[#b8c9d3] hover:text-white transition-opacity" href="#">Política de Privacidade </a>
+</div>
+</div>
+</footer>
+
+
+
+<!-- FAB for direct contact (Contextual Home) -->
+
+
+<button class="fixed bottom-8 right-8 z-[70] bg-[#fabd00] text-[#3f2e00] p-4 rounded-full shadow-[0_20px_40px_rgba(250,189,0,0.2)] flex items-center gap-3 active:scale-95 transition-all"> 
+    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+    <a href="#contact"> Reservar viagem
+
+<span class="font-label font-bold text-xs uppercase tracking-widest hidden md:block">  </span>
+</button>
+
+
+
+
+
+
+</body></html>
